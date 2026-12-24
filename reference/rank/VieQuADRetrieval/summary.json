@@ -1,0 +1,26 @@
+{
+  "dataset": "VieQuADRetrieval",
+  "queries": 2048,
+  "engine_startup_seconds": 42.023176821000106,
+  "rerank_seconds": 15866.706748898923,
+  "mean_seconds_per_query": 7.747415404735802,
+  "median_seconds_per_query": 7.878766080501919,
+  "bm25_metrics": {
+    "MAP@10": 0.3856,
+    "MAP@100": 0.3938,
+    "NDCG@10": 0.4961,
+    "NDCG@100": 0.5294,
+    "Recall@10": 0.5276,
+    "Recall@100": 0.6624,
+    "AllEvidence@10": 0.1372
+  },
+  "rankqwen3_metrics": {
+    "MAP@10": 0.4947,
+    "MAP@100": 0.501,
+    "NDCG@10": 0.5952,
+    "NDCG@100": 0.6187,
+    "Recall@10": 0.5715,
+    "Recall@100": 0.6624,
+    "AllEvidence@10": 0.1958
+  }
+}

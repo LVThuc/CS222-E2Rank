@@ -1,0 +1,26 @@
+{
+  "dataset": "VixSTORY",
+  "queries": 1700,
+  "engine_startup_seconds": 42.023176821000106,
+  "rerank_seconds": 23895.037367966932,
+  "mean_seconds_per_query": 14.055904334098196,
+  "median_seconds_per_query": 13.842889414000638,
+  "bm25_metrics": {
+    "MAP@10": 0.1841,
+    "MAP@100": 0.2013,
+    "NDCG@10": 0.2524,
+    "NDCG@100": 0.3235,
+    "Recall@10": 0.2943,
+    "Recall@100": 0.5224,
+    "AllEvidence@10": 0.1394
+  },
+  "rankqwen3_metrics": {
+    "MAP@10": 0.1786,
+    "MAP@100": 0.2009,
+    "NDCG@10": 0.2449,
+    "NDCG@100": 0.3265,
+    "Recall@10": 0.2724,
+    "Recall@100": 0.5224,
+    "AllEvidence@10": 0.1188
+  }
+}

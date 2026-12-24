@@ -1,0 +1,26 @@
+{
+  "dataset": "scifact",
+  "queries": 300,
+  "engine_startup_seconds": 42.023176821000106,
+  "rerank_seconds": 3763.9173938979875,
+  "mean_seconds_per_query": 12.546391312993292,
+  "median_seconds_per_query": 12.314507537497775,
+  "bm25_metrics": {
+    "MAP@10": 0.6333,
+    "MAP@100": 0.6398,
+    "NDCG@10": 0.6789,
+    "NDCG@100": 0.7067,
+    "Recall@10": 0.8038,
+    "Recall@100": 0.9253,
+    "AllEvidence@10": 0.7867
+  },
+  "rankqwen3_metrics": {
+    "MAP@10": 0.677,
+    "MAP@100": 0.6827,
+    "NDCG@10": 0.7173,
+    "NDCG@100": 0.7407,
+    "Recall@10": 0.8266,
+    "Recall@100": 0.9253,
+    "AllEvidence@10": 0.8067
+  }
+}

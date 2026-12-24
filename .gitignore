@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+/E2Rank/
+/llm4ranking/
+cache/
+data/
+model/
+models/
+prepared/
+results/
+tmp/
+*.log

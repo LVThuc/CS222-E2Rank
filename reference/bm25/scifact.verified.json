@@ -1,0 +1,1 @@
+{"dataset": "scifact", "queries": 300, "documents_ranked": 29966, "ndcg_at_10": 0.7343}

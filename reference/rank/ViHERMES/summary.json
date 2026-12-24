@@ -1,0 +1,26 @@
+{
+  "dataset": "ViHERMES",
+  "queries": 1561,
+  "engine_startup_seconds": 41.144806073999916,
+  "rerank_seconds": 21264.604864367993,
+  "mean_seconds_per_query": 13.622424640850733,
+  "median_seconds_per_query": 13.609972452999955,
+  "bm25_metrics": {
+    "MAP@10": 0.4608,
+    "MAP@100": 0.488,
+    "NDCG@10": 0.5568,
+    "NDCG@100": 0.6381,
+    "Recall@10": 0.6164,
+    "Recall@100": 0.8805,
+    "AllEvidence@10": 0.3812
+  },
+  "rankqwen3_metrics": {
+    "MAP@10": 0.4795,
+    "MAP@100": 0.5123,
+    "NDCG@10": 0.5797,
+    "NDCG@100": 0.6664,
+    "Recall@10": 0.6109,
+    "Recall@100": 0.8805,
+    "AllEvidence@10": 0.3447
+  }
+}

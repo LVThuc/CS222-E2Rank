@@ -1,0 +1,9 @@
+{
+  "em": 0.365,
+  "f1": 0.4043701298701299,
+  "seconds": 4.373064512804985,
+  "generated_tokens": 134.925,
+  "evidence_recall": 0.71125,
+  "queries": 200,
+  "searches": 2.04
+}
