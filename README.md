@@ -2,6 +2,8 @@
 
 Repo dùng cho seminar Advanced NLP. Chúng tôi đánh giá [E2Rank](https://github.com/Alibaba-NLP/E2Rank) trên 5 bộ dữ liệu, so sánh với RankQwen3 và thử thay bộ truy xuất của Search-R1. Các thí nghiệm dùng checkpoint có sẵn.
 
+**Bài báo gốc** · [E²Rank: Your Text Embedding can Also be an Effective and Efficient Listwise Reranker](https://arxiv.org/abs/2510.22733)
+
 **Xem nhanh** · [Kết quả tham khảo](#ket-qua) · [Cài đặt](#cai-dat) · [Chạy thử nghiệm](#chay) · [Đọc kết quả](#doc)
 
 ## Mô hình
